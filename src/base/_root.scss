@@ -1,0 +1,9 @@
+@use "../abstract/variables" as *;
+
+:root {
+  @each $fontFamily, $value in $fontFamilys {
+    --ff-#{$fontFamily}: #{$value};
+  }
+}
+
+
